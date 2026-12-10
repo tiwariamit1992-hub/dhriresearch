@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact DHRI Research | Academic Support Enquiries</title>
+  <meta
+    name="description"
+    content="Contact DHRI Research for academic tutoring, dissertation guidance, research support and personalised learning assistance."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact DHRI Research | Academic Support Enquiries" />
+  <meta
+    property="og:description"
+    content="Contact DHRI Research for academic tutoring, dissertation guidance, research support and personalised learning assistance."
+  />
+  <meta property="og:site_name" content="DHRI Research" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-root"></div>
+
+  <main id="main-content">
+    <!-- SECTION 1: CONTACT HERO -->
+    <section class="page-hero" aria-labelledby="contact-hero-heading">
+      <div class="container">
+        <span class="eyebrow">Contact Us</span>
+        <h1 id="contact-hero-heading" class="page-hero-title">Let's Start a Conversation.</h1>
+        <p class="page-hero-desc">
+          Have questions about our academic services? Need guidance with your research or learning requirements? Our team is here to help.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CONTACT INFORMATION CARDS -->
+    <section class="section" aria-label="Direct contact information">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <h2 class="card-title">Email Us</h2>
+            <p style="font-weight: 600; color: var(--navy-primary); margin-bottom: 8px;" data-config-email>
+              [INSERT OFFICIAL EMAIL]
+            </p>
+            <p class="card-text">Send us your questions and service enquiries.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h2 class="card-title">Call or WhatsApp</h2>
+            <p style="font-weight: 600; color: var(--navy-primary); margin-bottom: 8px;" data-config-phone>
+              [INSERT OFFICIAL NUMBER]
+            </p>
+            <p class="card-text">Connect with our team for assistance.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h2 class="card-title">Business Location</h2>
+            <p style="font-weight: 600; color: var(--navy-primary); margin-bottom: 8px;" data-config-location>
+              India
+            </p>
+            <p class="card-text">Serving students internationally through online academic support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CONTACT FORM -->
+    <section id="enquiry-form-section" class="section section--light" aria-labelledby="contact-form-heading">
+      <div class="container contact-layout">
+        <div class="form-card reveal">
+          <span class="eyebrow">Academic Enquiry</span>
+          <h2 id="contact-form-heading" class="section-title" style="margin-bottom: 8px;">How Can We Help You?</h2>
+          <p style="margin-bottom: 26px;">
+            Share your academic goals and support requirements below. All services are strictly tailored to ethical tutoring, research guidance, and skill development.
+          </p>
+
+          <form id="contact-enquiry-form" novalidate>
+            <!-- Honeypot spam trap & timing token -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="_website_url">Website</label>
+              <input type="text" id="_website_url" name="_website_url" tabindex="-1" autocomplete="off" />
+            </div>
+            <input type="hidden" id="form-loaded-at" name="formLoadedAt" value="" />
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="fullName">Full Name <span class="req">*</span></label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  required
+                />
+                <span class="field-error" id="error-fullName" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email">Email Address <span class="req">*</span></label>
+                <input
+                  class="form-input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@university.edu"
+                  required
+                />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="whatsappNumber">WhatsApp Number (with country code) <span class="req">*</span></label>
+                <input
+                  class="form-input"
+                  type="tel"
+                  id="whatsappNumber"
+                  name="whatsappNumber"
+                  autocomplete="tel"
+                  placeholder="+44 7700 900123"
+                  required
+                />
+                <span class="field-error" id="error-whatsappNumber" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="country">Country of Study <span class="req">*</span></label>
+                <select class="form-select" id="country" name="country" required>
+                  <option value="">Select country of study</option>
+                  <option value="United Kingdom">United Kingdom</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Canada">Canada</option>
+                  <option value="United States">United States</option>
+                  <option value="Ireland">Ireland</option>
+                  <option value="New Zealand">New Zealand</option>
+                  <option value="India">India</option>
+                  <option value="Other International Destination">Other International Destination</option>
+                </select>
+                <span class="field-error" id="error-country" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="university">University Name (optional)</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="university"
+                  name="university"
+                  placeholder="Optional"
+                />
+                <span class="field-error" id="error-university" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="subjectArea">Subject Area <span class="req">*</span></label>
+                <select class="form-select" id="subjectArea" name="subjectArea" required>
+                  <option value="">Select subject area</option>
+                  <option value="Business, Management & Marketing">Business, Management &amp; Marketing</option>
+                  <option value="Computer Science & IT">Computer Science &amp; IT</option>
+                  <option value="Data Science & Statistics">Data Science &amp; Statistics</option>
+                  <option value="Engineering & Technology">Engineering &amp; Technology</option>
+                  <option value="Finance, Accounting & Economics">Finance, Accounting &amp; Economics</option>
+                  <option value="Health Sciences & Nursing">Health Sciences &amp; Nursing</option>
+                  <option value="Law & Legal Studies">Law &amp; Legal Studies</option>
+                  <option value="Social Sciences, Education & Psychology">Social Sciences, Education &amp; Psychology</option>
+                  <option value="Other Subject Area">Other Subject Area</option>
+                </select>
+                <span class="field-error" id="error-subjectArea" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="serviceRequired">Service Required <span class="req">*</span></label>
+                <select class="form-select" id="serviceRequired" name="serviceRequired" required>
+                  <option value="">Select service required</option>
+                  <option value="Academic Tutoring">Academic Tutoring</option>
+                  <option value="Dissertation Guidance">Dissertation Guidance</option>
+                  <option value="Research Methodology">Research Methodology</option>
+                  <option value="Academic Proofreading">Academic Proofreading</option>
+                  <option value="Academic Editing">Academic Editing</option>
+                  <option value="Referencing Assistance">Referencing Assistance</option>
+                  <option value="Statistical Analysis Tutoring">Statistical Analysis Tutoring</option>
+                  <option value="Academic Writing Guidance">Academic Writing Guidance</option>
+                  <option value="Other Enquiry">Other Enquiry</option>
+                </select>
+                <span class="field-error" id="error-serviceRequired" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <span class="form-label">Preferred Contact Method <span class="req">*</span></span>
+                <div class="radio-group" role="radiogroup" aria-label="Preferred Contact Method">
+                  <label class="radio-pill">
+                    <input type="radio" name="preferredContact" value="Email" checked />
+                    <span>Email</span>
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="preferredContact" value="WhatsApp" />
+                    <span>WhatsApp</span>
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="preferredContact" value="Phone Call" />
+                    <span>Phone Call</span>
+                  </label>
+                </div>
+                <span class="field-error" id="error-preferredContact" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="message">Message / Enquiry <span class="req">*</span></label>
+                <textarea
+                  class="form-textarea"
+                  id="message"
+                  name="message"
+                  placeholder="Describe your topic, module focus, referencing style, or learning goals..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="privacyConsent" name="privacyConsent" required />
+                  <span>
+                    I agree to the <a href="privacy-policy.html">Privacy Policy</a> and consent to DHRI Research reviewing my enquiry to provide academic support information. <span class="req">*</span>
+                  </span>
+                </label>
+                <span class="field-error" id="error-privacyConsent" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div style="margin-top: 22px;">
+              <button type="submit" id="contact-submit-btn" class="btn btn--primary" style="width: 100%;">
+                Send Your Enquiry
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside aria-label="Support and integrity information">
+          <div class="contact-sidebar-card reveal" id="social-channels">
+            <h3 class="card-title">Working Hours</h3>
+            <p data-config-hours style="margin-bottom: 14px;">[INSERT WORKING HOURS]</p>
+            <h3 class="card-title">Academic Integrity Policy</h3>
+            <p style="font-size: 0.9375rem;">
+              DHRI Research supports ethical academic development—tutoring, research design coaching, statistical training, and editorial feedback. We never produce completed assignments or exam submissions on a student's behalf.
+            </p>
+          </div>
+
+          <div class="contact-sidebar-card reveal">
+            <h3 class="card-title">Serving International Students</h3>
+            <p style="font-size: 0.9375rem; margin-bottom: 12px;">
+              Online guidance across time zones for students studying in:
+            </p>
+            <ul class="check-list" style="margin: 0;">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>United Kingdom &amp; Ireland</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>Australia &amp; New Zealand</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>Canada &amp; United States</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FAQ / CONTACT SUPPORT -->
+    <section class="section" aria-labelledby="contact-faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Support FAQ</span>
+          <h2 id="contact-faq-heading" class="section-title">Need Help Before Contacting Us?</h2>
+        </div>
+
+        <div class="faq-list" data-faq-list>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="cfaq-1">
+              <span>What information should I include in my enquiry?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="cfaq-1" class="faq-panel">
+              Please share your subject area, country of study, degree level, the service you require (such as tutoring, methodology support, statistical training, or editing), and a brief overview of what you would like to learn or improve.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="cfaq-2">
+              <span>How long does it take to receive a response?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="cfaq-2" class="faq-panel" data-config-response>
+              [INSERT RESPONSE TIME POLICY — Enquiries are typically reviewed during working hours and answered promptly by our academic support team.]
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="cfaq-3">
+              <span>Can I contact you from outside India?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="cfaq-3" class="faq-panel">
+              Yes. DHRI Research operates from India and works primarily with students studying internationally across the United Kingdom, Australia, Canada, the United States, Ireland, New Zealand, and other regions via online communication channels.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: MAP / LOCATION -->
+    <section class="section section--light" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Location</span>
+          <h2 id="location-heading" class="section-title">India-Based Online Academic Support.</h2>
+        </div>
+
+        <div id="confirmed-location-container" class="location-notice reveal">
+          <p style="font-weight: 600; color: var(--navy-primary); margin-bottom: 6px;">
+            Business Location: India (Online International Support)
+          </p>
+          <p>
+            Registered street address and interactive map embed will be displayed here once the official business address is confirmed in site configuration.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FINAL CTA -->
+    <section class="section" aria-labelledby="contact-cta-heading">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 id="contact-cta-heading">We Look Forward to Hearing From You.</h2>
+          <p>
+            Your academic journey matters. Get in touch with DHRI Research to discuss your learning and research requirements.
+          </p>
+          <div class="cta-band-actions">
+            <a href="#enquiry-form-section" class="btn btn--primary">
+              Complete the Enquiry Form
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="index.html#services" class="btn btn--outline-light">Explore Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact-form.js"></script>
+</body>
+</html>
