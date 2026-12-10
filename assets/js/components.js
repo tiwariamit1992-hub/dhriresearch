@@ -130,7 +130,9 @@
     instagram:
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>',
     youtube:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>'
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>',
+    whatsapp:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
   };
 
   function getConfig() {
@@ -319,6 +321,13 @@
     const cfg = getConfig();
     const contact = cfg.contact || {};
     const social = cfg.social || {};
+    const brandName = (cfg.brand && cfg.brand.name) || 'DHRI Research';
+    const callDigits = contact.phoneDigits || contact.whatsappDigits || '';
+    const waDigits = contact.whatsappDigits || contact.phoneDigits || '';
+    const callHref = callDigits ? `tel:+${callDigits}` : 'contact.html#enquiry-form-section';
+    const waMessage = encodeURIComponent('Hello DHRI Research, I would like to enquire about academic support.');
+    const waHref = waDigits ? `https://wa.me/${waDigits}?text=${waMessage}` : 'contact.html#enquiry-form-section';
+    const waAttrs = waDigits ? ' target="_blank" rel="noopener noreferrer"' : '';
 
     const serviceFooterLinks = SERVICES.map(
       (s) => `<li><a href="index.html#service-${s.id}">${s.shortTitle}</a></li>`
@@ -406,6 +415,23 @@
           </div>
         </div>
       </footer>
+
+      <aside class="mentor-bar" id="mentor-bar" aria-label="Talk to a mentor quick actions">
+        <div class="mentor-bar-info">
+          <span class="mentor-bar-kicker">Talk to a Mentor</span>
+          <strong class="mentor-bar-title">${brandName}</strong>
+        </div>
+        <div class="mentor-bar-actions">
+          <a href="${callHref}" class="mentor-btn mentor-btn--call" aria-label="Call DHRI Research now">
+            ${ICONS.phone}
+            <span>Call Now</span>
+          </a>
+          <a href="${waHref}" class="mentor-btn mentor-btn--whatsapp" aria-label="Chat with DHRI Research on WhatsApp"${waAttrs}>
+            ${ICONS.whatsapp}
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </aside>
 
       <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
         ${ICONS.arrowUp}
