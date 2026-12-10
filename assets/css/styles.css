@@ -1721,6 +1721,13 @@ ul {
   background-color: var(--navy-dark);
   color: #CBD7E4;
   padding-top: 64px;
+  padding-bottom: 112px;
+}
+
+@media (min-width: 640px) {
+  .site-footer {
+    padding-bottom: 92px;
+  }
 }
 
 .footer-grid {
@@ -1864,11 +1871,148 @@ ul {
   text-decoration: underline;
 }
 
+/* ---------- Static Bottom Mentor Bar ---------- */
+.mentor-bar {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 950;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(11, 37, 69, 0.14);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .mentor-bar {
+    left: auto;
+    right: 20px;
+    bottom: 20px;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    padding: 11px 14px 11px 20px;
+  }
+}
+
+.mentor-bar-info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (min-width: 640px) {
+  .mentor-bar-info {
+    display: block;
+    padding-bottom: 0;
+    padding-right: 16px;
+    border-bottom: none;
+    border-right: 1px solid var(--border);
+  }
+}
+
+.mentor-bar-kicker {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.mentor-bar-title {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.9875rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .mentor-bar-title {
+    margin-top: 2px;
+    font-size: 1.03125rem;
+  }
+}
+
+.mentor-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mentor-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--white);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--t-fast) var(--ease-out),
+    transform var(--t-fast) var(--ease-out),
+    box-shadow var(--t-fast) var(--ease-out);
+}
+
+@media (min-width: 640px) {
+  .mentor-btn {
+    flex: 0 0 auto;
+  }
+}
+
+.mentor-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.mentor-btn--call {
+  background-color: var(--navy-primary);
+  box-shadow: 0 4px 12px rgba(16, 47, 86, 0.22);
+}
+
+.mentor-btn--call:hover {
+  background-color: var(--navy-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(11, 37, 69, 0.28);
+}
+
+.mentor-btn--whatsapp {
+  background-color: #1B9E4B;
+  box-shadow: 0 4px 12px rgba(27, 158, 75, 0.24);
+}
+
+.mentor-btn--whatsapp:hover {
+  background-color: #15803D;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(21, 128, 61, 0.3);
+}
+
 /* ---------- Back to Top Button ---------- */
 .back-to-top {
   position: fixed;
-  right: 20px;
-  bottom: 20px;
+  right: 16px;
+  bottom: 120px;
   z-index: 900;
   width: 44px;
   height: 44px;
@@ -1894,6 +2038,13 @@ ul {
 
 .back-to-top:hover {
   background: var(--teal-dark);
+}
+
+@media (min-width: 640px) {
+  .back-to-top {
+    right: 20px;
+    bottom: 96px;
+  }
 }
 
 /* ---------- Subtle Scroll Reveal ---------- */
